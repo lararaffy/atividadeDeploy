@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  background-color: #faf8f6;
+  color: #4a4442;
+}
+
+#root {
+  display: flex;
+  min-height: 100vh;
+}
